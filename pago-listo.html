@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vendo Fácil · Pago</title>
+<style>
+  :root { --rosa:#DB2777; --tinta:#1F1A1D; --gris:#6E6168; --papel:#F7F6F7; }
+  @media (prefers-color-scheme: dark) { :root { --tinta:#EEE8EB; --gris:#B5AAB0; --papel:#161314; --rosa:#F472B6; } }
+  * { box-sizing:border-box; margin:0; }
+  body { min-height:100svh; display:grid; place-items:center; padding:24px;
+         font:16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         background:var(--papel); color:var(--tinta); }
+  main { max-width:22rem; text-align:center; }
+  .marca { width:64px; height:64px; border-radius:20px; margin:0 auto 24px; display:grid; place-items:center;
+           background:var(--rosa); color:#fff; font-size:32px; }
+  h1 { font-size:1.5rem; line-height:1.25; margin-bottom:8px; }
+  p { color:var(--gris); }
+  .cancelado .marca { background:var(--gris); }
+</style>
+</head>
+<body>
+<main id="m">
+  <div class="marca" aria-hidden="true">✓</div>
+  <h1 id="t">Listo, tu suscripción está activa</h1>
+  <p id="d">Ya puedes cerrar esta página y regresar a Vendo Fácil. Tu acceso se actualiza en unos segundos.</p>
+</main>
+<script>
+  var e = new URLSearchParams(location.search).get("estado");
+  if (e === "cancelado") {
+    document.getElementById("m").className = "cancelado";
+    document.querySelector(".marca").textContent = "←";
+    document.getElementById("t").textContent = "No se hizo ningún cobro";
+    document.getElementById("d").textContent = "Cancelaste el pago. Regresa a Vendo Fácil cuando quieras intentarlo de nuevo.";
+  } else if (e !== "listo") {
+    document.getElementById("t").textContent = "Regresa a Vendo Fácil";
+    document.getElementById("d").textContent = "Los cambios a tu suscripción ya se guardaron. Puedes cerrar esta página.";
+  }
+</script>
+</body>
+</html>
