@@ -1,0 +1,682 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English. Generado desde tools/strings_src.py: edite ahí y vuelva a generar. -->
+<resources>
+    <string name="notifications_history">Received notifications</string>
+    <string name="notifications_history_empty">No notifications yet. Your appointments, reminders and promotions will show up here.</string>
+    <string name="notifications_history_more">Show %1$d more</string>
+    <string name="notifications_not_delivered">It did not reach your phone at the time</string>
+    <string name="notifications_prefs">Which notifications to get</string>
+    <string name="sub_trial_info">First %1$d days free</string>
+    <string name="sub_start_trial">Try %1$d days free</string>
+    <string name="sell_none">No sales yet</string>
+    <string name="sell_action_label">Sell %1$s</string>
+    <string name="palette_blue">Blue</string>
+    <string name="palette_teal">Teal</string>
+    <string name="palette_indigo">Indigo</string>
+    <string name="palette_purple">Purple</string>
+    <string name="palette_red">Red</string>
+    <string name="palette_orange">Orange</string>
+    <string name="palette_ink_paper">Ink and paper</string>
+    <string name="palette_graphite_orange">Graphite and orange</string>
+    <string name="stamps_progress">%1$d of %2$d</string>
+    <string name="loading">Loading…</string>
+    <string name="membership_left_label">Days left</string>
+    <string name="membership_until_label">Ends</string>
+    <string name="tagline">One tap per sale. The math does itself.</string>
+    <string name="action_add">Add</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_save">Save</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_use_photo">Use photo</string>
+    <string name="tab_sell">Sell</string>
+    <string name="login_continue_google">Continue with Google</string>
+    <string name="login_legal_prefix">By continuing you accept the </string>
+    <string name="login_legal_middle"> and the </string>
+    <string name="legal_terms">Terms of Service</string>
+    <string name="legal_privacy">Privacy Notice</string>
+    <string name="login_needs_internet">You need internet to sign in the first time. Connect and try again.</string>
+    <string name="login_connection_lost">The connection was lost. Try again.</string>
+    <string name="login_server_error">We couldn\'t sign you in (%1$s). Try again.</string>
+    <string name="login_canceled">You canceled sign-in.</string>
+    <string name="login_no_account">There\'s no Google account on this phone. Add one in Android Settings and try again.</string>
+    <string name="login_google_error">Couldn\'t sign in with Google: %1$s</string>
+    <string name="restore_title">Restoring your data</string>
+    <string name="restore_preparing">Getting ready…</string>
+    <string name="restore_progress">%1$s: %2$d of %3$d</string>
+    <string name="restore_offline">No connection. Connect to finish restoring your data.</string>
+    <string name="restore_failed">Couldn\'t restore everything: %1$s. Try again.</string>
+    <string name="stage_settings">Preferences</string>
+    <string name="stage_business">Your business</string>
+    <string name="stage_products">Products</string>
+    <string name="stage_sales">Sales</string>
+    <string name="stage_stock">Stock</string>
+    <string name="stage_photos">Photos</string>
+    <string name="update_title">Update the app</string>
+    <string name="update_body">This version is no longer supported. Download the new version to keep selling; your data is safe.</string>
+    <string name="update_action">Download the new version</string>
+    <string name="sub_title">Vendo Fácil full access</string>
+    <string name="sub_price_per_month">%1$s per month</string>
+    <string name="sub_renewal_info">Renews automatically every month. Cancel anytime from \"Manage\"; you keep access until the end of the paid month.</string>
+    <string name="sub_subscribe">Subscribe</string>
+    <string name="sub_restore">I paid, check</string>
+    <string name="sub_manage">Manage or cancel</string>
+    <string name="sub_state_active">Active</string>
+    <string name="sub_state_in_grace">Active, with a payment problem</string>
+    <string name="sub_state_on_hold">On hold due to a pending payment</string>
+    <string name="sub_state_pending">Payment pending</string>
+    <string name="sub_state_canceled">Canceled</string>
+    <string name="sub_state_expired">Expired</string>
+    <string name="sub_state_paused">Paused</string>
+    <string name="sub_state_none">No subscription</string>
+    <string name="sub_renews_on">Renews on %1$s</string>
+    <string name="sub_access_until">Access until %1$s</string>
+    <string name="sub_fix_payment">Update your card in \"Manage\" to keep your access.</string>
+    <string name="sell_today">Today</string>
+    <string name="sell_button">Sold</string>
+    <string name="sell_sold">Sold: %1$s</string>
+    <string name="sell_read_only">No active subscription: view only.</string>
+    <string name="sell_empty_title">Add your first product</string>
+    <string name="sell_empty_body">With a photo, name and price. Then just tap the product every time you sell.</string>
+    <string name="sell_empty_action">Add product</string>
+    <string name="stock_out">Out of stock</string>
+    <string name="stock_left">%1$d left</string>
+    <string name="stock_out_title">Out of stock</string>
+    <string name="stock_out_body">According to your stock there\'s no %1$s left. Record the sale anyway?</string>
+    <string name="stock_out_sell_anyway">Sell anyway</string>
+    <string name="stock_restock">Restock</string>
+    <string name="stock_restock_title">Restock %1$s</string>
+    <string name="stock_restock_quantity">Units received</string>
+    <string name="stock_track">Track stock</string>
+    <string name="stock_track_help">Each sale subtracts one unit; we\'ll warn you when it\'s running low.</string>
+    <string name="stock_current">Current stock</string>
+    <string name="stock_current_help">How many you have now. Changing the number records an adjustment.</string>
+    <string name="stock_low_threshold">Warn when this many are left (optional)</string>
+    <string name="stock_low_threshold_help">For example 5: you\'ll see \"5 left\" highlighted.</string>
+    <string name="products_count">%1$d of %2$d products</string>
+    <string name="products_cost_short">cost %1$s</string>
+    <string name="products_empty_title">You don\'t have products yet</string>
+    <string name="products_empty_body">Add what you sell: corn, tamales, haircuts… with a photo and price.</string>
+    <string name="products_empty_action">Add the first one</string>
+    <string name="filter_all">All</string>
+    <string name="filter_products">Products</string>
+    <string name="filter_services">Services</string>
+    <string name="kind_product">Product</string>
+    <string name="kind_service">Service</string>
+    <string name="product_new">New product</string>
+    <string name="product_edit">Edit product</string>
+    <string name="product_deleted">Deleted product</string>
+    <string name="product_price_change_note">Price and cost changes only apply to new sales.</string>
+    <string name="product_delete_title">Delete product?</string>
+    <string name="product_delete_body">It will no longer appear for selling. Its sales stay in your history and stats.</string>
+    <string name="photo_take">Take photo</string>
+    <string name="photo_gallery">Gallery</string>
+    <string name="photo_remove">Remove photo</string>
+    <string name="crop_hint">Drag and pinch the photo to frame it.</string>
+    <string name="field_name">Name</string>
+    <string name="field_price">Selling price</string>
+    <string name="field_cost">Cost (optional)</string>
+    <string name="field_cost_help">What it costs you; used to calculate your profit</string>
+    <string name="field_description">Description (optional)</string>
+    <string name="err_name_empty">Enter the name</string>
+    <string name="err_name_long">40 characters max</string>
+    <string name="err_price_empty">Enter the price</string>
+    <string name="err_price_zero">The price must be greater than zero</string>
+    <string name="err_price_high">The maximum price is $99,999.99</string>
+    <string name="err_price_invalid">Enter a valid price, for example 25 or 25.50</string>
+    <string name="err_cost_high">$99,999.99 max</string>
+    <string name="err_cost_invalid">Enter a valid cost or leave it empty</string>
+    <string name="err_description_long">140 characters max</string>
+    <string name="err_stock_invalid">Enter a quantity between 0 and 99,999</string>
+    <string name="err_limit_reached">You\'ve reached the limit of 100 active products. Delete one to add another.</string>
+    <string name="err_photo_failed">Couldn\'t save the photo. Try another image.</string>
+    <string name="share_price_list">Share price list</string>
+    <string name="share_as_image">As an image</string>
+    <string name="share_as_text">As text</string>
+    <string name="price_list_title">Price list</string>
+    <string name="price_list_subtitle">Price list</string>
+    <string name="history_previous_day">Previous day</string>
+    <string name="history_next_day">Next day</string>
+    <string name="history_empty_title">No sales this day</string>
+    <string name="history_empty_body">When you sell, each sale shows up here with its time.</string>
+    <string name="history_line">%1$d × %2$s</string>
+    <string name="history_voided">Voided</string>
+    <string name="history_void">Void</string>
+    <string name="history_void_title">Void this sale?</string>
+    <string name="history_void_body">%1$s for %2$s. It will no longer count in your sales and profit.</string>
+    <string name="range_today">Today</string>
+    <string name="range_yesterday">Yesterday</string>
+    <string name="range_last_7">Last 7 days</string>
+    <string name="range_this_week">This week</string>
+    <string name="range_this_month">This month</string>
+    <string name="range_last_month">Last month</string>
+    <string name="range_custom">Pick dates</string>
+    <string name="stats_empty_title">No sales in this period</string>
+    <string name="stats_empty_body">Pick other dates or record sales to see your numbers.</string>
+    <string name="stats_sales">Sales</string>
+    <string name="stats_profit">Profit</string>
+    <string name="stats_profit_estimated">Estimated profit*</string>
+    <string name="stats_count">Number of sales</string>
+    <string name="stats_units">Units</string>
+    <string name="stats_estimated_note">* Some products have no cost recorded; their profit was calculated as if the cost were zero.</string>
+    <string name="stats_by_day">By day</string>
+    <string name="stats_top">Best sellers</string>
+    <string name="stats_chart_description">Sales by day chart. Best day: %1$s</string>
+    <string name="sync_done">Everything is backed up.</string>
+    <string name="sync_offline_later">No connection. It\'ll back up automatically when you\'re online.</string>
+    <string name="sync_failed">Couldn\'t back up now: %1$s</string>
+    <string name="settings_your_account">Your account</string>
+    <string name="settings_button_size">Button size</string>
+    <string name="settings_sales">Sales</string>
+    <string name="settings_cutoff">End-of-day time</string>
+    <string name="settings_cutoff_help">For businesses that sell after midnight</string>
+    <string name="settings_sound">Sound when selling</string>
+    <string name="settings_vibration">Vibration when selling</string>
+    <string name="settings_keep_screen_on">Keep the screen on</string>
+    <string name="settings_photos_wifi">Photos on Wi-Fi only</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_backup">Cloud backup</string>
+    <string name="settings_last_backup">Last backup: %1$s</string>
+    <string name="settings_no_backup">No backup yet</string>
+    <string name="settings_sync_now">Sync now</string>
+    <string name="settings_info">Help and information</string>
+    <string name="settings_version">Version %1$s (%2$d)</string>
+    <string name="settings_sign_out">Sign out</string>
+    <string name="export_title">Export my data (CSV)</string>
+    <string name="export_subject">My Vendo Fácil data</string>
+    <string name="export_failed">Couldn\'t export your data.</string>
+    <string name="csv_products_file">products.csv</string>
+    <string name="csv_sales_file">sales.csv</string>
+    <string name="csv_id">ID</string>
+    <string name="csv_name">Name</string>
+    <string name="csv_kind">Type</string>
+    <string name="csv_price">Price</string>
+    <string name="csv_cost">Cost</string>
+    <string name="csv_description">Description</string>
+    <string name="csv_stock">Stock</string>
+    <string name="csv_deleted">Deleted</string>
+    <string name="csv_date">Date</string>
+    <string name="csv_product">Product</string>
+    <string name="csv_quantity">Quantity</string>
+    <string name="csv_unit_price">Unit price</string>
+    <string name="csv_unit_cost">Unit cost</string>
+    <string name="csv_total">Total</string>
+    <string name="csv_voided">Voided</string>
+    <string name="csv_yes">Yes</string>
+    <string name="csv_no">No</string>
+    <string name="sign_out_title">Sign out?</string>
+    <string name="sign_out_body">Your products, sales and photos will be removed from this phone. They stay in the cloud and come back when you sign in again.</string>
+    <string name="sign_out_unsynced_title">There are unsaved changes</string>
+    <string name="sign_out_unsynced_body">%1$d changes haven\'t reached the cloud because there\'s no connection. If you sign out now, they\'ll be lost.</string>
+    <string name="sign_out_anyway">Sign out anyway</string>
+    <string name="delete_account">Delete my account</string>
+    <string name="delete_title">Delete your account</string>
+    <string name="delete_body">Your products, photos, sales, stock, preferences and business brand will be deleted forever. This can\'t be undone.</string>
+    <string name="delete_subscription_warning">Important: this does NOT cancel your subscription. Cancel it first in Subscription → Manage.</string>
+    <string name="delete_confirm_word">DELETE</string>
+    <string name="delete_type_word">Type %1$s to confirm</string>
+    <string name="delete_needs_internet">You need internet to delete your account.</string>
+    <string name="delete_failed">Couldn\'t delete the account. Try again.</string>
+    <string name="business_title">My business</string>
+    <string name="business_subtitle">Name, logo and colors</string>
+    <string name="business_trade_name">Business name</string>
+    <string name="business_logo">Logo</string>
+    <string name="business_logo_remove">Remove logo</string>
+    <string name="business_colors">Colors</string>
+    <string name="business_palettes">Tap a suggested palette, or tap a color circle to pick it by hand.</string>
+    <string name="business_color_primary">Main (bar and buttons)</string>
+    <string name="business_color_secondary">Sold button</string>
+    <string name="business_color_accent">Accent</string>
+    <string name="business_color_background">Background</string>
+    <string name="color_pick">Pick</string>
+    <string name="color_clear">Clear</string>
+    <string name="color_hue">Hue</string>
+    <string name="color_saturation">Saturation</string>
+    <string name="color_brightness">Brightness</string>
+    <string name="business_color_invalid">Use the #RRGGBB format</string>
+    <string name="business_color_low_contrast">Low contrast: the app will adjust the shade so text stays readable</string>
+    <string name="business_color_default">Empty = app color</string>
+    <string name="business_preview">Preview</string>
+    <string name="business_saved">Saved.</string>
+    <string name="business_reset">Reset brand</string>
+    <string name="business_reset_body">The business name, logo and colors will be removed. Your hours are kept.</string>
+    <string name="business_reset_action">Reset</string>
+    <string name="hours_title">Business hours</string>
+    <string name="hours_subtitle">Days and shifts you\'re open</string>
+    <string name="hours_help">Up to 3 shifts per day. If you close after midnight, end the shift at 24:00 and continue the next day.</string>
+    <string name="hours_open">Open</string>
+    <string name="hours_closed">Closed</string>
+    <string name="hours_open_now">Open</string>
+    <string name="hours_closed_now">Closed</string>
+    <string name="hours_add_shift">Add shift</string>
+    <string name="hours_remove_shift">Remove shift</string>
+    <string name="hours_copy_to">Copy to…</string>
+    <string name="hours_copy_title">Copy %1$s hours to:</string>
+    <string name="hours_timezone">Time zone</string>
+    <string name="hours_err_day">Invalid day</string>
+    <string name="hours_err_closed">A closed day has no shifts</string>
+    <string name="hours_err_needs_interval">Add at least one shift or mark the day as closed</string>
+    <string name="hours_err_too_many">3 shifts per day max</string>
+    <string name="hours_err_format">Use the HH:MM format</string>
+    <string name="hours_err_order">Each shift must open before it closes</string>
+    <string name="hours_err_overlap">Shifts must not overlap</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_subtitle">Received notifications and which ones to get</string>
+    <string name="notifications_permission_off">Notifications are turned off for the app. Turn them on in your phone settings to get alerts.</string>
+    <string name="notifications_open_settings">Open notification settings</string>
+    <string name="notifications_subscription">Subscription</string>
+    <string name="notifications_subscription_help">If a payment fails, or your subscription expires or renews.</string>
+    <string name="notifications_daily">Daily summary</string>
+    <string name="notifications_daily_help">Your sales and profit for the day, at the time you choose. Hidden on the lock screen.</string>
+    <string name="notifications_daily_time">Summary time</string>
+    <string name="notifications_announcements">Vendo Fácil news</string>
+    <string name="notifications_announcements_help">Important news and maintenance.</string>
+    <string name="notifications_quiet_hours">Non-urgent alerts only arrive between 9:00 and 21:00.</string>
+    <string name="channel_subscription">Subscription</string>
+    <string name="channel_subscription_desc">Payment and expiration alerts</string>
+    <string name="channel_daily">Daily summary</string>
+    <string name="channel_daily_desc">Your sales of the day</string>
+    <string name="channel_announcements">News</string>
+    <string name="channel_announcements_desc">Vendo Fácil news</string>
+    <string name="help_title">Help</string>
+    <string name="help_subtitle">FAQ and contact</string>
+    <string name="help_show_tutorial">Show the tutorial</string>
+    <string name="help_contact">Contact support</string>
+    <string name="help_contact_note">We\'ll reply from %1$s.</string>
+    <string name="licenses_title">Open-source licenses</string>
+    <string name="licenses_intro">Vendo Fácil uses these open-source libraries. Thanks to their authors.</string>
+    <string name="tutorial_skip">Skip</string>
+    <string name="tutorial_next">Next</string>
+    <string name="tutorial_start">Get started</string>
+    <string name="tutorial_step">%1$d of %2$d</string>
+    <string name="action_ok">OK</string>
+    <string name="action_switch">Switch</string>
+    <string name="tab_agenda">Agenda</string>
+    <string name="tab_clients">Clients</string>
+    <string name="tab_catalog">Catalog</string>
+    <string name="tab_more">More</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_book">Book</string>
+    <string name="tab_appointments">My visits</string>
+    <string name="tab_profile">Profile</string>
+    <string name="agenda_book_action">Book</string>
+    <string name="agenda_new">New appointment</string>
+    <string name="agenda_empty_title">No appointments this day</string>
+    <string name="agenda_empty_body">Your clients\' bookings show up here instantly. You can also book one yourself.</string>
+    <string name="agenda_empty_action">Book an appointment</string>
+    <string name="agenda_next_week">Next week</string>
+    <string name="agenda_prev_week">Previous week</string>
+    <string name="agenda_today">Today</string>
+    <string name="agenda_pick_date">Pick a date</string>
+    <string name="agenda_no_clients">You have no clients yet. Share your code so they can join.</string>
+    <string name="agenda_no_services">Mark at least one product as a service with a duration to take bookings.</string>
+    <string name="appt_action_cancel">Cancel appointment</string>
+    <string name="appt_action_client">View client</string>
+    <string name="appt_action_complete">Finish and record visit</string>
+    <string name="appt_action_confirm">Confirm</string>
+    <string name="appt_action_no_show">No-show</string>
+    <string name="appt_action_start">Start</string>
+    <string name="appt_status_pending">Pending</string>
+    <string name="appt_status_confirmed">Confirmed</string>
+    <string name="appt_status_in_progress">In progress</string>
+    <string name="appt_status_completed">Completed</string>
+    <string name="appt_status_cancelled">Cancelled</string>
+    <string name="appt_status_no_show">No-show</string>
+    <string name="slots_title">Available times</string>
+    <string name="slots_none">No free times this day. Try another one.</string>
+    <string name="slots_pick_service">Pick a service to see the times.</string>
+    <string name="field_client">Client</string>
+    <string name="field_service">Service</string>
+    <string name="field_staff">Professional</string>
+    <string name="field_note">Note</string>
+    <string name="field_duration">Duration (minutes)</string>
+    <string name="field_duration_help">If it\'s a service, clients can book it with this duration.</string>
+    <string name="service_bookable">It\'s a bookable service</string>
+    <string name="book_title">Book an appointment</string>
+    <string name="book_step_service">Service</string>
+    <string name="book_step_staff">With whom?</string>
+    <string name="book_step_day">Day and time</string>
+    <string name="book_note">Note for the business (optional)</string>
+    <string name="book_confirm">Confirm booking</string>
+    <string name="book_done_title">You\'re booked!</string>
+    <string name="book_done_body">We\'ll remind you a day before and an hour before.</string>
+    <string name="book_done_action">See my visits</string>
+    <string name="booking_title">Bookings and public profile</string>
+    <string name="booking_subtitle">How clients find and book you</string>
+    <string name="booking_profile">Business profile</string>
+    <string name="booking_category">Category</string>
+    <string name="booking_category_hint">Barbershop, spa, gym…</string>
+    <string name="booking_description">Description</string>
+    <string name="booking_address">Address</string>
+    <string name="booking_phone">Phone</string>
+    <string name="booking_listed">Show in the directory</string>
+    <string name="booking_listed_help">Anyone can find you by name. If off, people can only join with your code.</string>
+    <string name="booking_code_help">Your clients type this code in the app to join your business.</string>
+    <string name="booking_rules">Booking rules</string>
+    <string name="booking_enabled">Accept online bookings</string>
+    <string name="booking_enabled_help">Clients choose service, professional and time from their phone.</string>
+    <string name="booking_slot">Time slot interval</string>
+    <string name="booking_notice">Minimum notice</string>
+    <string name="booking_notice_none">None</string>
+    <string name="booking_ahead">How many days ahead they can book</string>
+    <string name="booking_points">Points program</string>
+    <string name="booking_points_per_visit">Points per visit</string>
+    <string name="booking_points_help">Added automatically when you finish an appointment or record a visit.</string>
+    <string name="channel_appointments">Appointments and memberships</string>
+    <string name="channel_appointments_desc">Confirmations, changes and reminders for your appointments.</string>
+    <string name="channel_promotions">Promotions</string>
+    <string name="channel_promotions_desc">Offers from the businesses you belong to.</string>
+    <string name="client_greeting">Welcome back!</string>
+    <string name="client_book_now">Book</string>
+    <string name="client_switch_business">Switch business</string>
+    <string name="client_my_businesses">My businesses</string>
+    <string name="client_add_business">Add a business</string>
+    <string name="client_membership">Membership</string>
+    <string name="client_no_membership_help">Ask the business about its plans.</string>
+    <string name="client_points">Points</string>
+    <string name="client_points_per_visit">+%1$d per visit</string>
+    <string name="client_visits">Visits</string>
+    <string name="client_last_visit">Last: %1$s</string>
+    <string name="client_next_appointment">Your next appointment</string>
+    <string name="client_no_upcoming">You have no upcoming appointments.</string>
+    <string name="client_promotions">Promotions</string>
+    <string name="client_points_history">Points activity</string>
+    <string name="client_with_staff">With %1$s</string>
+    <string name="client_booking_off_title">This business doesn\'t take online bookings</string>
+    <string name="client_booking_off_body">Contact them directly to book.</string>
+    <string name="client_no_services_title">No services yet</string>
+    <string name="client_no_services_body">The business hasn\'t published bookable services yet.</string>
+    <string name="client_pick_service">Which service would you like?</string>
+    <string name="client_no_appointments_title">No appointments yet</string>
+    <string name="client_no_appointments_body">Once you book, your appointments and history show up here.</string>
+    <string name="client_no_appointments">No appointments</string>
+    <string name="client_upcoming">Upcoming</string>
+    <string name="client_past">History</string>
+    <string name="client_cancel_title">Cancel the appointment?</string>
+    <string name="client_cancel_body">%1$s, %2$s. The business will be notified.</string>
+    <string name="client_leave">Remove</string>
+    <string name="client_leave_title">Remove this business?</string>
+    <string name="client_leave_body">You\'ll stop seeing %1$s and its promotions. Your points are kept if you join again.</string>
+    <string name="client_add_points">Add points</string>
+    <string name="client_redeem">Redeem points</string>
+    <string name="client_points_added">Points added</string>
+    <string name="client_points_redeemed">Points redeemed</string>
+    <string name="client_no_points">No points activity</string>
+    <string name="client_record_visit">Record visit</string>
+    <string name="client_visit_recorded">Visit recorded</string>
+    <string name="client_appointments">Appointments</string>
+    <string name="client_assign">Assign membership</string>
+    <string name="client_renew">Renew membership</string>
+    <string name="client_assign_title">Membership</string>
+    <string name="client_membership_assigned">Membership assigned</string>
+    <string name="client_membership_cancelled">Membership cancelled</string>
+    <string name="client_cancel_membership">Cancel membership</string>
+    <string name="client_cancel_membership_title">Cancel the membership?</string>
+    <string name="client_cancel_membership_body">The %1$s plan will end today.</string>
+    <string name="client_notes">Private notes</string>
+    <string name="client_notes_hint">Preferences, allergies, anything to remember</string>
+    <string name="client_notes_saved">Notes saved</string>
+    <string name="client_since">Client since %1$s</string>
+    <string name="clients_search">Search clients</string>
+    <string name="clients_empty_title">No clients yet</string>
+    <string name="clients_empty_body">Share your code: clients type it in the app and show up here.</string>
+    <string name="clients_invite">Invite clients</string>
+    <string name="clients_code_label">Your code</string>
+    <string name="clients_code_help">Share it on WhatsApp or post it at your counter.</string>
+    <string name="clients_invite_text">Book appointments and earn points with me on the Vendo Fácil app. My code is %1$s</string>
+    <string name="clients_membership_until">%1$s · until %2$s</string>
+    <string name="clients_no_membership">No membership</string>
+    <string name="membership_valid_until">Valid until %1$s</string>
+    <string name="membership_ends_soon">Ends soon</string>
+    <string name="membership_unlimited">Unlimited visits</string>
+    <string name="membership_visits">%1$d of %2$d visits used</string>
+    <string name="points_reason_visit">Visit</string>
+    <string name="points_reason_redeem">Redeemed</string>
+    <string name="points_reason_adjust">Adjustment</string>
+    <string name="directory_title">Find businesses</string>
+    <string name="directory_welcome">Find your business</string>
+    <string name="directory_welcome_body">Join to book, see your membership and earn points.</string>
+    <string name="directory_code_title">Got a code?</string>
+    <string name="directory_code_help">It\'s 6 letters and numbers the business shares with you.</string>
+    <string name="directory_find">Find code</string>
+    <string name="directory_search">Business name or category</string>
+    <string name="directory_empty_title">No results</string>
+    <string name="directory_empty_body">Try another name or ask the business for its code.</string>
+    <string name="directory_member">Already a member</string>
+    <string name="directory_join">Join</string>
+    <string name="directory_open">Open</string>
+    <string name="directory_join_body">The business will see your name and can send you confirmations and promotions.</string>
+    <string name="error_title">Couldn\'t load</string>
+    <string name="err_generic">Something went wrong. Try again.</string>
+    <string name="err_network">No connection. Check your internet.</string>
+    <string name="err_slot_taken">That time was just taken. Pick another.</string>
+    <string name="err_too_soon">That time is too soon to book.</string>
+    <string name="err_too_far">You can\'t book that far ahead yet.</string>
+    <string name="err_outside_hours">The business is closed at that time.</string>
+    <string name="err_staff_unavailable">That person isn\'t available at that time.</string>
+    <string name="err_booking_disabled">This business doesn\'t take online bookings.</string>
+    <string name="err_service_not_bookable">That service can\'t be booked.</string>
+    <string name="err_too_many_appointments">You already have many upcoming appointments here.</string>
+    <string name="err_not_a_member">Join this business first.</string>
+    <string name="err_code_not_found">We couldn\'t find a business with that code.</string>
+    <string name="err_code_required">This business only accepts clients with its code.</string>
+    <string name="err_own_business">That\'s your own business.</string>
+    <string name="err_not_allowed">You\'re not allowed to do that.</string>
+    <string name="err_already_closed">This appointment is already closed.</string>
+    <string name="err_not_enough_points">Not enough points.</string>
+    <string name="err_plan_not_found">That plan no longer exists.</string>
+    <string name="err_promotion_limit">You\'ve reached the limit of 3 promotions per day.</string>
+    <string name="err_payments_not_ready">Payments aren\'t set up yet. Try later.</string>
+    <string name="err_duration_invalid">Enter a duration from 5 to 600 minutes.</string>
+    <string name="history_title">Sales history</string>
+    <string name="history_subtitle">Sales by day and undo</string>
+    <string name="stats_title">Statistics</string>
+    <string name="stats_subtitle">Sales and profit</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Language, display and account</string>
+    <string name="settings_general">General</string>
+    <string name="settings_use_as_client">Use as a client</string>
+    <string name="settings_use_as_client_help">Book at other businesses with this account.</string>
+    <string name="settings_use_as_owner">Use as an owner</string>
+    <string name="settings_use_as_owner_help">Run your own business.</string>
+    <string name="switch_to_client_body">You\'ll see the app as a client. Your owner data is kept and you can switch back anytime.</string>
+    <string name="switch_to_owner_body">You\'ll see the app as a business owner. Your client businesses are kept.</string>
+    <string name="login_feature_sales">One-tap sales, offline</string>
+    <string name="login_feature_agenda">Agenda and online bookings</string>
+    <string name="login_feature_memberships">Memberships and points for your clients</string>
+    <string name="more_business">Your business</string>
+    <string name="more_reports">Reports</string>
+    <string name="more_app">App</string>
+    <string name="notifications_allow">Allow</string>
+    <string name="notifications_appointments">Appointments</string>
+    <string name="notifications_appointments_help_owner">We notify you when a client books or cancels.</string>
+    <string name="notifications_appointments_help_client">Confirmations and reminders 24 h and 1 h before.</string>
+    <string name="notifications_promotions">Promotions</string>
+    <string name="notifications_promotions_help">Offers from your businesses (at most 3 a day each).</string>
+    <string name="palette_violet">Warm violet</string>
+    <string name="palette_spa">Spa</string>
+    <string name="palette_rose">Rose</string>
+    <string name="palette_ocean">Ocean</string>
+    <string name="palette_forest">Forest</string>
+    <string name="palette_graphite">Dark gray</string>
+    <string name="palette_plum_gold">Plum and gold</string>
+    <string name="palette_lavender_night">Lavender night</string>
+    <string name="plans_title">Membership plans</string>
+    <string name="plans_subtitle">Validity, visits and price</string>
+    <string name="plans_help">Plans are assigned by hand to each client when they pay you.</string>
+    <string name="plans_add">New plan</string>
+    <string name="plans_edit">Edit plan</string>
+    <string name="plans_empty_title">No plans</string>
+    <string name="plans_empty_body">Create a monthly, visit-pack or yearly plan.</string>
+    <string name="plans_name_hint">Monthly, 10 visits…</string>
+    <string name="plans_benefits">Benefits</string>
+    <string name="plans_benefits_hint">What the plan includes</string>
+    <string name="plans_days">Validity (days)</string>
+    <string name="plans_days_help">The client gets a reminder 3 days before it ends.</string>
+    <string name="plans_visits">Visits included</string>
+    <string name="plans_visits_help">Leave empty for unlimited visits.</string>
+    <string name="plans_active">Available</string>
+    <string name="plans_active_help">Unavailable plans can\'t be assigned.</string>
+    <string name="plans_inactive">Unavailable</string>
+    <string name="promo_title">Promotions</string>
+    <string name="promo_subtitle">Messages to all your clients</string>
+    <string name="promo_help">Sent as a notification to clients who accept promotions. Up to 3 a day.</string>
+    <string name="promo_new">New promotion</string>
+    <string name="promo_field_title">Title</string>
+    <string name="promo_field_body">Message</string>
+    <string name="promo_send">Send</string>
+    <string name="promo_confirm_title">Send the promotion?</string>
+    <string name="promo_confirm_body">It will be sent to your clients now and can\'t be undone.</string>
+    <string name="promo_sent_title">Promotion sent</string>
+    <string name="promo_empty">You haven\'t sent promotions yet.</string>
+    <string name="role_title">How will you use Vendo Fácil?</string>
+    <string name="role_body">You can change it later in Settings.</string>
+    <string name="role_owner_title">I run a business</string>
+    <string name="role_owner_body">Sell, take bookings, manage clients, memberships and promotions.</string>
+    <string name="role_client_title">I\'m a client</string>
+    <string name="role_client_body">Book at your favorite places, see your membership and earn points.</string>
+    <string name="role_hint">The same account works for both.</string>
+    <string name="staff_title">Staff</string>
+    <string name="staff_subtitle">Who serves and which services</string>
+    <string name="staff_help">Without staff, appointments are booked with the business.</string>
+    <string name="staff_add">Add person</string>
+    <string name="staff_edit">Edit person</string>
+    <string name="staff_empty_title">No staff</string>
+    <string name="staff_empty_body">Add who serves so clients can choose.</string>
+    <string name="staff_role">Role</string>
+    <string name="staff_role_hint">Barber, therapist, trainer…</string>
+    <string name="staff_services">Services offered</string>
+    <string name="staff_services_help">If none are selected, they offer all.</string>
+    <string name="staff_all_services">All services</string>
+    <string name="staff_any">Anyone</string>
+    <string name="staff_active">Active</string>
+    <string name="staff_inactive">Inactive</string>
+    <string name="staff_delete_title">Remove this person?</string>
+    <string name="staff_delete_body">%1$s will no longer be bookable. Past appointments are kept.</string>
+    <string name="stock_low">%1$s left</string>
+    <string name="sub_screen_title">Subscription</string>
+    <string name="sub_pitch_short">Your whole business in one app</string>
+    <string name="sub_benefit_sales">Unlimited sales, even offline</string>
+    <string name="sub_benefit_agenda">Agenda and online bookings for your clients</string>
+    <string name="sub_benefit_clients">Clients, memberships, points and promotions</string>
+    <string name="sub_benefit_backup">Cloud backup and multiple phones</string>
+    <string name="sub_stripe_note">You pay by card on a secure Stripe page. When you\'re done, come back to the app.</string>
+    <string name="sync_state_synced">Everything saved to the cloud</string>
+    <string name="sync_state_offline">Offline: will save later</string>
+    <string name="sync_state_error">Couldn\'t sync</string>
+    <string name="sync_state_pending_short">Saving…</string>
+    <string name="more_subscription">Subscription</string>
+    <plurals name="sold_today">
+        <item quantity="one">%d sold today</item>
+        <item quantity="other">%d sold today</item>
+    </plurals>
+    <plurals name="units">
+        <item quantity="one">%d unit</item>
+        <item quantity="other">%d units</item>
+    </plurals>
+    <plurals name="agenda_count">
+        <item quantity="one">%d appointment</item>
+        <item quantity="other">%d appointments</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="days_left">
+        <item quantity="one">%d day left</item>
+        <item quantity="other">%d days left</item>
+    </plurals>
+    <plurals name="points">
+        <item quantity="one">%d point</item>
+        <item quantity="other">%d points</item>
+    </plurals>
+    <plurals name="points_available">
+        <item quantity="one">%d point available</item>
+        <item quantity="other">%d points available</item>
+    </plurals>
+    <plurals name="promo_sent">
+        <item quantity="one">Sent to %d client</item>
+        <item quantity="other">Sent to %d clients</item>
+    </plurals>
+    <plurals name="recipients">
+        <item quantity="one">%d client</item>
+        <item quantity="other">%d clients</item>
+    </plurals>
+    <plurals name="sync_state_pending">
+        <item quantity="one">%d change to save</item>
+        <item quantity="other">%d changes to save</item>
+    </plurals>
+    <plurals name="units_sold">
+        <item quantity="one">%d unit sold today</item>
+        <item quantity="other">%d units sold today</item>
+    </plurals>
+    <plurals name="upcoming_count">
+        <item quantity="one">%d upcoming</item>
+        <item quantity="other">%d upcoming</item>
+    </plurals>
+    <plurals name="visits">
+        <item quantity="one">%d visit</item>
+        <item quantity="other">%d visits</item>
+    </plurals>
+    <string-array name="button_sizes">
+        <item>Very small</item>
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+        <item>Very large</item>
+    </string-array>
+    <string-array name="language_names">
+        <item>System language</item>
+        <item>Español</item>
+        <item>English</item>
+    </string-array>
+    <string-array name="week_days">
+        <item>Monday</item>
+        <item>Tuesday</item>
+        <item>Wednesday</item>
+        <item>Thursday</item>
+        <item>Friday</item>
+        <item>Saturday</item>
+        <item>Sunday</item>
+    </string-array>
+    <string-array name="tutorial_titles">
+        <item>Your catalog and services</item>
+        <item>Your agenda</item>
+        <item>Your clients</item>
+        <item>Sell with one tap</item>
+    </string-array>
+    <string-array name="tutorial_bodies">
+        <item>Add products and services with prices. Give services a duration so clients can book them.</item>
+        <item>Bookings arrive on their own with no overlaps. Confirm, start and finish each appointment here.</item>
+        <item>Share your code, assign memberships and add points on each visit. You can also send promotions.</item>
+        <item>Tap \"Sold\" every time you sell. Works offline, and you see your profit in Statistics.</item>
+    </string-array>
+    <string-array name="faq_questions">
+        <item>Does it work offline?</item>
+        <item>How do I fix a wrong sale?</item>
+        <item>How does stock work?</item>
+        <item>What if I change phones?</item>
+        <item>How do I cancel the subscription?</item>
+        <item>Why does profit say \"estimated\"?</item>
+        <item>Can I use the app on two phones?</item>
+        <item>How do my clients join?</item>
+        <item>How do I charge for memberships?</item>
+        <item>Can two appointments overlap?</item>
+    </string-array>
+    <string-array name="faq_answers">
+        <item>Yes. You record sales and edit products offline; everything backs up automatically when you\'re online.</item>
+        <item>Right after selling, tap \"Undo\". If it\'s too late, go to History and tap \"Void\" on that sale.</item>
+        <item>Turn on \"Track stock\" for the product and enter how many you have. Each sale subtracts one unit; voiding a sale adds it back. Use \"Restock\" when goods arrive.</item>
+        <item>Sign in with the same Google account and your products, sales, photos and brand come back automatically.</item>
+        <item>In Subscription tap \"Manage\": Stripe\'s secure portal opens where you cancel or change your card. You keep access until the end of the paid month.</item>
+        <item>Some products have no cost recorded; their profit is calculated as if the cost were zero. Add the cost to make it exact.</item>
+        <item>Yes, with the same Google account. Sales from both are added up without duplicates.</item>
+        <item>They download the app, choose \"I\'m a client\" and type your code (in Clients → Invite). If you turn on the directory, they can also find you by name.</item>
+        <item>You charge in your business as usual, then assign the plan from the client\'s page. The app tracks validity and visits.</item>
+        <item>No. The server checks each booking instantly and rejects a time that\'s taken, even if two people book at once.</item>
+    </string-array>
+</resources>

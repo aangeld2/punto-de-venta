@@ -1,0 +1,14 @@
+.gradle/
+build/
+/local.properties
+.idea/
+*.iml
+.DS_Store
+/captures
+.kotlin/
+
+# Archivos con llaves o datos de este equipo: nunca se suben
+app/google-services.json
+*.jks
+*.keystore
+.env

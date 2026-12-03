@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tema oscuro: solo cambia la ventana inicial (superficie y principal del esquema oscuro). Las semillas son las mismas. -->
+<resources>
+    <color name="window_background">#141314</color>
+    <color name="window_primary">#FFB1C7</color>
+</resources>

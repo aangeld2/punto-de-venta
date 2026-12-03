@@ -1,0 +1,683 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Español (idioma por defecto). Generado desde tools/strings_src.py: edite ahí y vuelva a generar. -->
+<resources>
+    <string name="notifications_history">Avisos recibidos</string>
+    <string name="notifications_history_empty">Aún no tienes avisos. Aquí verás tus citas, recordatorios y promociones.</string>
+    <string name="notifications_history_more">Ver %1$d más</string>
+    <string name="notifications_not_delivered">No llegó a tu teléfono en su momento</string>
+    <string name="notifications_prefs">Qué avisos recibir</string>
+    <string name="sub_trial_info">Los primeros %1$d días son gratis</string>
+    <string name="sub_start_trial">Probar %1$d días gratis</string>
+    <string name="sell_none">Sin ventas todavía</string>
+    <string name="sell_action_label">Vender %1$s</string>
+    <string name="palette_blue">Azul</string>
+    <string name="palette_teal">Verde azulado</string>
+    <string name="palette_indigo">Índigo</string>
+    <string name="palette_purple">Morado</string>
+    <string name="palette_red">Rojo</string>
+    <string name="palette_orange">Naranja</string>
+    <string name="palette_ink_paper">Tinta y papel</string>
+    <string name="palette_graphite_orange">Grafito y naranja</string>
+    <string name="stamps_progress">%1$d de %2$d</string>
+    <string name="loading">Cargando…</string>
+    <string name="membership_left_label">Días restantes</string>
+    <string name="membership_until_label">Vence</string>
+    <string name="app_name" translatable="false">Vendo Fácil</string>
+    <string name="tagline">Un toque por venta. La cuenta se hace sola.</string>
+    <string name="action_add">Agregar</string>
+    <string name="action_apply">Aplicar</string>
+    <string name="action_back">Volver</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_undo">Deshacer</string>
+    <string name="action_use_photo">Usar foto</string>
+    <string name="tab_sell">Vender</string>
+    <string name="login_continue_google">Continuar con Google</string>
+    <string name="login_legal_prefix">Al continuar aceptas los </string>
+    <string name="login_legal_middle"> y el </string>
+    <string name="legal_terms">Términos del servicio</string>
+    <string name="legal_privacy">Aviso de privacidad</string>
+    <string name="login_needs_internet">Para entrar la primera vez necesitas internet. Conéctate e inténtalo de nuevo.</string>
+    <string name="login_connection_lost">Se perdió la conexión. Inténtalo de nuevo.</string>
+    <string name="login_server_error">No pudimos iniciar sesión (%1$s). Inténtalo de nuevo.</string>
+    <string name="login_canceled">Cancelaste el inicio de sesión.</string>
+    <string name="login_no_account">No hay una cuenta de Google en este teléfono. Agrégala en Ajustes de Android e inténtalo de nuevo.</string>
+    <string name="login_google_error">No se pudo iniciar sesión con Google: %1$s</string>
+    <string name="restore_title">Recuperando tus datos</string>
+    <string name="restore_preparing">Preparando…</string>
+    <string name="restore_progress">%1$s: %2$d de %3$d</string>
+    <string name="restore_offline">Sin conexión. Conéctate para terminar de recuperar tus datos.</string>
+    <string name="restore_failed">No se pudo recuperar todo: %1$s. Vuelve a intentarlo.</string>
+    <string name="stage_settings">Preferencias</string>
+    <string name="stage_business">Tu negocio</string>
+    <string name="stage_products">Productos</string>
+    <string name="stage_sales">Ventas</string>
+    <string name="stage_stock">Existencias</string>
+    <string name="stage_photos">Fotos</string>
+    <string name="update_title">Actualiza la app</string>
+    <string name="update_body">Esta versión ya no es compatible. Descarga la nueva versión para seguir vendiendo; tus datos están a salvo.</string>
+    <string name="update_action">Descargar la nueva versión</string>
+    <string name="sub_title">Vendo Fácil completo</string>
+    <string name="sub_price_per_month">%1$s al mes</string>
+    <string name="sub_renewal_info">Se renueva automáticamente cada mes. Cancélala cuando quieras desde \"Administrar\"; conservas el acceso hasta el final del mes pagado.</string>
+    <string name="sub_subscribe">Suscribirme</string>
+    <string name="sub_restore">Ya pagué, revisar</string>
+    <string name="sub_manage">Administrar o cancelar</string>
+    <string name="sub_state_active">Activa</string>
+    <string name="sub_state_in_grace">Activa, con un problema de pago</string>
+    <string name="sub_state_on_hold">En espera por un pago pendiente</string>
+    <string name="sub_state_pending">Pago pendiente</string>
+    <string name="sub_state_canceled">Cancelada</string>
+    <string name="sub_state_expired">Vencida</string>
+    <string name="sub_state_paused">En pausa</string>
+    <string name="sub_state_none">Sin suscripción</string>
+    <string name="sub_renews_on">Se renueva el %1$s</string>
+    <string name="sub_access_until">Acceso hasta el %1$s</string>
+    <string name="sub_fix_payment">Actualiza tu tarjeta en \"Administrar\" para no perder el acceso.</string>
+    <string name="sell_today">Hoy</string>
+    <string name="sell_button">Vendido</string>
+    <string name="sell_sold">Vendido: %1$s</string>
+    <string name="sell_read_only">Sin suscripción vigente: solo consulta.</string>
+    <string name="sell_empty_title">Agrega tu primer producto</string>
+    <string name="sell_empty_body">Con foto, nombre y precio. Después solo tocas el producto cada vez que vendas.</string>
+    <string name="sell_empty_action">Agregar producto</string>
+    <string name="stock_out">Agotado</string>
+    <string name="stock_left">Quedan %1$d</string>
+    <string name="stock_out_title">Producto agotado</string>
+    <string name="stock_out_body">Según tus existencias ya no hay %1$s. ¿Registrar la venta de todos modos?</string>
+    <string name="stock_out_sell_anyway">Vender de todos modos</string>
+    <string name="stock_restock">Reabastecer</string>
+    <string name="stock_restock_title">Reabastecer %1$s</string>
+    <string name="stock_restock_quantity">Unidades que llegaron</string>
+    <string name="stock_track">Controlar existencias</string>
+    <string name="stock_track_help">Cada venta descuenta una unidad; te avisamos cuando quedan pocas.</string>
+    <string name="stock_current">Existencias actuales</string>
+    <string name="stock_current_help">Cuántas tienes ahora. Si cambias el número, se registra un ajuste.</string>
+    <string name="stock_low_threshold">Avisar cuando queden (opcional)</string>
+    <string name="stock_low_threshold_help">Por ejemplo 5: verás \"Quedan 5\" resaltado.</string>
+    <string name="products_count">%1$d de %2$d productos</string>
+    <string name="products_cost_short">costo %1$s</string>
+    <string name="products_empty_title">Todavía no tienes productos</string>
+    <string name="products_empty_body">Agrega lo que vendes: elotes, tamales, cortes de cabello… con su foto y precio.</string>
+    <string name="products_empty_action">Agregar el primero</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_products">Productos</string>
+    <string name="filter_services">Servicios</string>
+    <string name="kind_product">Producto</string>
+    <string name="kind_service">Servicio</string>
+    <string name="product_new">Nuevo producto</string>
+    <string name="product_edit">Editar producto</string>
+    <string name="product_deleted">Producto eliminado</string>
+    <string name="product_price_change_note">Los cambios de precio y costo solo aplican a las ventas nuevas.</string>
+    <string name="product_delete_title">¿Eliminar producto?</string>
+    <string name="product_delete_body">Dejará de aparecer para vender. Sus ventas se conservan en el historial y las estadísticas.</string>
+    <string name="photo_take">Tomar foto</string>
+    <string name="photo_gallery">Galería</string>
+    <string name="photo_remove">Quitar foto</string>
+    <string name="crop_hint">Mueve y acerca la foto con los dedos para encuadrarla.</string>
+    <string name="field_name">Nombre</string>
+    <string name="field_price">Precio de venta</string>
+    <string name="field_cost">Costo (opcional)</string>
+    <string name="field_cost_help">Lo que te cuesta a ti; sirve para calcular tu ganancia</string>
+    <string name="field_description">Descripción (opcional)</string>
+    <string name="err_name_empty">Escribe el nombre</string>
+    <string name="err_name_long">Máximo 40 caracteres</string>
+    <string name="err_price_empty">Escribe el precio</string>
+    <string name="err_price_zero">El precio debe ser mayor que cero</string>
+    <string name="err_price_high">El precio máximo es $99,999.99</string>
+    <string name="err_price_invalid">Escribe un precio válido, por ejemplo 25 o 25.50</string>
+    <string name="err_cost_high">Máximo $99,999.99</string>
+    <string name="err_cost_invalid">Escribe un costo válido o déjalo vacío</string>
+    <string name="err_description_long">Máximo 140 caracteres</string>
+    <string name="err_stock_invalid">Escribe una cantidad entre 0 y 99,999</string>
+    <string name="err_limit_reached">Llegaste al límite de 100 productos activos. Elimina alguno para agregar otro.</string>
+    <string name="err_photo_failed">No se pudo guardar la foto. Intenta con otra imagen.</string>
+    <string name="share_price_list">Compartir lista de precios</string>
+    <string name="share_as_image">Como imagen</string>
+    <string name="share_as_text">Como texto</string>
+    <string name="price_list_title">Lista de precios</string>
+    <string name="price_list_subtitle">Lista de precios</string>
+    <string name="history_previous_day">Día anterior</string>
+    <string name="history_next_day">Día siguiente</string>
+    <string name="history_empty_title">Sin ventas este día</string>
+    <string name="history_empty_body">Cuando vendas, aquí verás cada venta con su hora.</string>
+    <string name="history_line">%1$d × %2$s</string>
+    <string name="history_voided">Anulada</string>
+    <string name="history_void">Anular</string>
+    <string name="history_void_title">¿Anular esta venta?</string>
+    <string name="history_void_body">%1$s por %2$s. Dejará de contar en tus ventas y ganancias.</string>
+    <string name="range_today">Hoy</string>
+    <string name="range_yesterday">Ayer</string>
+    <string name="range_last_7">Últimos 7 días</string>
+    <string name="range_this_week">Esta semana</string>
+    <string name="range_this_month">Este mes</string>
+    <string name="range_last_month">Mes anterior</string>
+    <string name="range_custom">Elegir fechas</string>
+    <string name="stats_empty_title">Sin ventas en este periodo</string>
+    <string name="stats_empty_body">Elige otras fechas o registra ventas para ver tus números.</string>
+    <string name="stats_sales">Ventas</string>
+    <string name="stats_profit">Ganancia</string>
+    <string name="stats_profit_estimated">Ganancia estimada*</string>
+    <string name="stats_count">Número de ventas</string>
+    <string name="stats_units">Unidades</string>
+    <string name="stats_estimated_note">* Hay productos sin costo registrado; su ganancia se calculó como si el costo fuera cero.</string>
+    <string name="stats_by_day">Por día</string>
+    <string name="stats_top">Lo más vendido</string>
+    <string name="stats_chart_description">Gráfica de ventas por día. Mejor día: %1$s</string>
+    <string name="sync_done">Todo respaldado.</string>
+    <string name="sync_offline_later">Sin conexión. Se respaldará solo cuando vuelva el internet.</string>
+    <string name="sync_failed">No se pudo respaldar ahora: %1$s</string>
+    <string name="settings_your_account">Tu cuenta</string>
+    <string name="settings_button_size">Tamaño de los botones</string>
+    <string name="settings_sales">Ventas</string>
+    <string name="settings_cutoff">Hora de cierre del día</string>
+    <string name="settings_cutoff_help">Para negocios que venden de madrugada</string>
+    <string name="settings_sound">Sonido al vender</string>
+    <string name="settings_vibration">Vibración al vender</string>
+    <string name="settings_keep_screen_on">Mantener la pantalla encendida</string>
+    <string name="settings_photos_wifi">Fotos solo con Wi-Fi</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_backup">Respaldo en la nube</string>
+    <string name="settings_last_backup">Último respaldo: %1$s</string>
+    <string name="settings_no_backup">Aún no hay respaldo</string>
+    <string name="settings_sync_now">Sincronizar ahora</string>
+    <string name="settings_info">Ayuda e información</string>
+    <string name="settings_version">Versión %1$s (%2$d)</string>
+    <string name="settings_sign_out">Cerrar sesión</string>
+    <string name="export_title">Exportar mis datos (CSV)</string>
+    <string name="export_subject">Mis datos de Vendo Fácil</string>
+    <string name="export_failed">No se pudieron exportar los datos.</string>
+    <string name="csv_products_file">productos.csv</string>
+    <string name="csv_sales_file">ventas.csv</string>
+    <string name="csv_id">ID</string>
+    <string name="csv_name">Nombre</string>
+    <string name="csv_kind">Tipo</string>
+    <string name="csv_price">Precio</string>
+    <string name="csv_cost">Costo</string>
+    <string name="csv_description">Descripción</string>
+    <string name="csv_stock">Existencias</string>
+    <string name="csv_deleted">Eliminado</string>
+    <string name="csv_date">Fecha</string>
+    <string name="csv_product">Producto</string>
+    <string name="csv_quantity">Cantidad</string>
+    <string name="csv_unit_price">Precio unitario</string>
+    <string name="csv_unit_cost">Costo unitario</string>
+    <string name="csv_total">Total</string>
+    <string name="csv_voided">Anulada</string>
+    <string name="csv_yes">Sí</string>
+    <string name="csv_no">No</string>
+    <string name="sign_out_title">¿Cerrar sesión?</string>
+    <string name="sign_out_body">Se borrarán de este teléfono tus productos, ventas y fotos. Siguen guardados en la nube y vuelven al entrar de nuevo.</string>
+    <string name="sign_out_unsynced_title">Hay cambios sin respaldar</string>
+    <string name="sign_out_unsynced_body">%1$d cambios aún no llegan a la nube porque no hay conexión. Si cierras sesión ahora, se perderán.</string>
+    <string name="sign_out_anyway">Cerrar sesión de todos modos</string>
+    <string name="delete_account">Eliminar mi cuenta</string>
+    <string name="delete_title">Eliminar tu cuenta</string>
+    <string name="delete_body">Se borrarán para siempre tus productos, fotos, ventas, existencias, preferencias y la marca de tu negocio. No se puede deshacer.</string>
+    <string name="delete_subscription_warning">Importante: esto NO cancela tu suscripción. Cancélala antes en Suscripción → Administrar.</string>
+    <string name="delete_confirm_word">ELIMINAR</string>
+    <string name="delete_type_word">Escribe %1$s para confirmar</string>
+    <string name="delete_needs_internet">Necesitas internet para eliminar tu cuenta.</string>
+    <string name="delete_failed">No se pudo eliminar la cuenta. Inténtalo de nuevo.</string>
+    <string name="business_title">Mi negocio</string>
+    <string name="business_subtitle">Nombre, logotipo y colores</string>
+    <string name="business_trade_name">Nombre comercial</string>
+    <string name="business_logo">Logotipo</string>
+    <string name="business_logo_remove">Quitar logotipo</string>
+    <string name="business_colors">Colores</string>
+    <string name="business_palettes">Toca una paleta sugerida, o toca un círculo de color para elegirlo a mano.</string>
+    <string name="business_color_primary">Principal (barra y botones)</string>
+    <string name="business_color_secondary">Botón Vendido</string>
+    <string name="business_color_accent">Acento</string>
+    <string name="business_color_background">Fondo</string>
+    <string name="color_pick">Elegir</string>
+    <string name="color_clear">Quitar</string>
+    <string name="color_hue">Tono</string>
+    <string name="color_saturation">Intensidad</string>
+    <string name="color_brightness">Brillo</string>
+    <string name="business_color_invalid">Usa el formato #RRGGBB</string>
+    <string name="business_color_low_contrast">Poco contraste: la app ajustará el tono para que el texto se lea bien</string>
+    <string name="business_color_default">Vacío = color de la app</string>
+    <string name="business_preview">Vista previa</string>
+    <string name="business_saved">Guardado.</string>
+    <string name="business_reset">Restablecer marca</string>
+    <string name="business_reset_body">Se quitarán el nombre comercial, el logotipo y los colores. Tu horario se conserva.</string>
+    <string name="business_reset_action">Restablecer</string>
+    <string name="hours_title">Horario de atención</string>
+    <string name="hours_subtitle">Días y turnos en que atiendes</string>
+    <string name="hours_help">Hasta 3 turnos por día. Si cierras después de medianoche, termina el turno a las 24:00 y continúa al día siguiente.</string>
+    <string name="hours_open">Abierto</string>
+    <string name="hours_closed">Cerrado</string>
+    <string name="hours_open_now">Abierto</string>
+    <string name="hours_closed_now">Cerrado</string>
+    <string name="hours_add_shift">Agregar turno</string>
+    <string name="hours_remove_shift">Quitar turno</string>
+    <string name="hours_copy_to">Copiar a…</string>
+    <string name="hours_copy_title">Copiar el horario del %1$s a:</string>
+    <string name="hours_timezone">Zona horaria</string>
+    <string name="hours_err_day">Día inválido</string>
+    <string name="hours_err_closed">Un día cerrado no lleva turnos</string>
+    <string name="hours_err_needs_interval">Agrega al menos un turno o marca el día como cerrado</string>
+    <string name="hours_err_too_many">Máximo 3 turnos por día</string>
+    <string name="hours_err_format">Usa el formato HH:MM</string>
+    <string name="hours_err_order">Cada turno debe abrir antes de cerrar</string>
+    <string name="hours_err_overlap">Los turnos no deben traslaparse</string>
+    <string name="notifications_title">Notificaciones</string>
+    <string name="notifications_subtitle">Avisos recibidos y qué avisos recibir</string>
+    <string name="notifications_permission_off">Las notificaciones están desactivadas para la app. Actívalas en los ajustes del teléfono para recibir avisos.</string>
+    <string name="notifications_open_settings">Abrir ajustes de notificaciones</string>
+    <string name="notifications_subscription">Suscripción</string>
+    <string name="notifications_subscription_help">Si falla un cobro, vence o se renueva tu suscripción.</string>
+    <string name="notifications_daily">Resumen diario</string>
+    <string name="notifications_daily_help">Tus ventas y ganancia del día, a la hora que elijas. Se oculta en la pantalla bloqueada.</string>
+    <string name="notifications_daily_time">Hora del resumen</string>
+    <string name="notifications_announcements">Avisos de Vendo Fácil</string>
+    <string name="notifications_announcements_help">Novedades importantes y mantenimientos.</string>
+    <string name="notifications_quiet_hours">Los avisos que no son urgentes solo llegan entre las 9:00 y las 21:00.</string>
+    <string name="channel_subscription">Suscripción</string>
+    <string name="channel_subscription_desc">Avisos sobre pagos y vencimiento</string>
+    <string name="channel_daily">Resumen diario</string>
+    <string name="channel_daily_desc">Tus ventas del día</string>
+    <string name="channel_announcements">Avisos</string>
+    <string name="channel_announcements_desc">Novedades de Vendo Fácil</string>
+    <string name="help_title">Ayuda</string>
+    <string name="help_subtitle">Preguntas frecuentes y contacto</string>
+    <string name="help_show_tutorial">Ver el tutorial</string>
+    <string name="help_contact">Escribir a soporte</string>
+    <string name="help_contact_note">Te respondemos en %1$s.</string>
+    <string name="licenses_title">Licencias de código abierto</string>
+    <string name="licenses_intro">Vendo Fácil usa estas bibliotecas de código abierto. Gracias a sus autores.</string>
+    <string name="tutorial_skip">Saltar</string>
+    <string name="tutorial_next">Siguiente</string>
+    <string name="tutorial_start">Empezar</string>
+    <string name="tutorial_step">%1$d de %2$d</string>
+    <string name="action_ok">Aceptar</string>
+    <string name="action_switch">Cambiar</string>
+    <string name="tab_agenda">Agenda</string>
+    <string name="tab_clients">Clientes</string>
+    <string name="tab_catalog">Catálogo</string>
+    <string name="tab_more">Más</string>
+    <string name="tab_home">Inicio</string>
+    <string name="tab_book">Reservar</string>
+    <string name="tab_appointments">Mis citas</string>
+    <string name="tab_profile">Perfil</string>
+    <string name="agenda_book_action">Agendar</string>
+    <string name="agenda_new">Nueva cita</string>
+    <string name="agenda_empty_title">Sin citas este día</string>
+    <string name="agenda_empty_body">Las reservas de tus clientes aparecen aquí al instante. También puedes agendar tú.</string>
+    <string name="agenda_empty_action">Agendar una cita</string>
+    <string name="agenda_next_week">Semana siguiente</string>
+    <string name="agenda_prev_week">Semana anterior</string>
+    <string name="agenda_today">Hoy</string>
+    <string name="agenda_pick_date">Elegir fecha</string>
+    <string name="agenda_no_clients">Aún no tienes clientes. Comparte tu código para que se unan.</string>
+    <string name="agenda_no_services">Marca al menos un producto como servicio con duración para poder agendar.</string>
+    <string name="appt_action_cancel">Cancelar cita</string>
+    <string name="appt_action_client">Ver cliente</string>
+    <string name="appt_action_complete">Terminar y registrar visita</string>
+    <string name="appt_action_confirm">Confirmar</string>
+    <string name="appt_action_no_show">No se presentó</string>
+    <string name="appt_action_start">Iniciar</string>
+    <string name="appt_status_pending">Por confirmar</string>
+    <string name="appt_status_confirmed">Confirmada</string>
+    <string name="appt_status_in_progress">En curso</string>
+    <string name="appt_status_completed">Atendida</string>
+    <string name="appt_status_cancelled">Cancelada</string>
+    <string name="appt_status_no_show">No asistió</string>
+    <string name="slots_title">Horarios disponibles</string>
+    <string name="slots_none">No hay horarios libres este día. Prueba otro.</string>
+    <string name="slots_pick_service">Elige un servicio para ver los horarios.</string>
+    <string name="field_client">Cliente</string>
+    <string name="field_service">Servicio</string>
+    <string name="field_staff">Profesional</string>
+    <string name="field_note">Nota</string>
+    <string name="field_duration">Duración (minutos)</string>
+    <string name="field_duration_help">Si es un servicio, los clientes lo podrán reservar con esta duración.</string>
+    <string name="service_bookable">Es un servicio que se reserva</string>
+    <string name="book_title">Reservar cita</string>
+    <string name="book_step_service">Servicio</string>
+    <string name="book_step_staff">¿Con quién?</string>
+    <string name="book_step_day">Día y hora</string>
+    <string name="book_note">Nota para el negocio (opcional)</string>
+    <string name="book_confirm">Confirmar reserva</string>
+    <string name="book_done_title">¡Listo, ya tienes tu cita!</string>
+    <string name="book_done_body">Te avisaremos un día antes y una hora antes.</string>
+    <string name="book_done_action">Ver mis citas</string>
+    <string name="booking_title">Reservas y perfil público</string>
+    <string name="booking_subtitle">Cómo te encuentran y reservan tus clientes</string>
+    <string name="booking_profile">Perfil del negocio</string>
+    <string name="booking_category">Giro</string>
+    <string name="booking_category_hint">Barbería, spa, gimnasio…</string>
+    <string name="booking_description">Descripción</string>
+    <string name="booking_address">Dirección</string>
+    <string name="booking_phone">Teléfono</string>
+    <string name="booking_listed">Aparecer en el directorio</string>
+    <string name="booking_listed_help">Cualquier persona podrá encontrarte por nombre. Si lo apagas, solo entran con tu código.</string>
+    <string name="booking_code_help">Tus clientes escriben este código en la app para unirse a tu negocio.</string>
+    <string name="booking_rules">Reglas de reserva</string>
+    <string name="booking_enabled">Aceptar reservas en línea</string>
+    <string name="booking_enabled_help">Tus clientes eligen servicio, profesional y horario desde su teléfono.</string>
+    <string name="booking_slot">Cada cuánto empiezan los horarios</string>
+    <string name="booking_notice">Anticipación mínima</string>
+    <string name="booking_notice_none">Sin mínimo</string>
+    <string name="booking_ahead">Con cuántos días de anticipación pueden reservar</string>
+    <string name="booking_points">Programa de puntos</string>
+    <string name="booking_points_per_visit">Puntos por visita</string>
+    <string name="booking_points_help">Se suman solos al terminar cada cita o al registrar una visita.</string>
+    <string name="channel_appointments">Citas y membresías</string>
+    <string name="channel_appointments_desc">Confirmaciones, cambios y recordatorios de tus citas.</string>
+    <string name="channel_promotions">Promociones</string>
+    <string name="channel_promotions_desc">Ofertas de los negocios a los que perteneces.</string>
+    <string name="client_greeting">¡Hola de nuevo!</string>
+    <string name="client_book_now">Reservar</string>
+    <string name="client_switch_business">Cambiar de negocio</string>
+    <string name="client_my_businesses">Mis negocios</string>
+    <string name="client_add_business">Agregar negocio</string>
+    <string name="client_membership">Membresía</string>
+    <string name="client_no_membership_help">Pregunta en el negocio por sus planes.</string>
+    <string name="client_points">Puntos</string>
+    <string name="client_points_per_visit">+%1$d por visita</string>
+    <string name="client_visits">Visitas</string>
+    <string name="client_last_visit">Última: %1$s</string>
+    <string name="client_next_appointment">Tu próxima cita</string>
+    <string name="client_no_upcoming">No tienes citas próximas.</string>
+    <string name="client_promotions">Promociones</string>
+    <string name="client_points_history">Movimientos de puntos</string>
+    <string name="client_with_staff">Con %1$s</string>
+    <string name="client_booking_off_title">Este negocio no recibe reservas en línea</string>
+    <string name="client_booking_off_body">Comunícate directamente para agendar.</string>
+    <string name="client_no_services_title">Aún no hay servicios</string>
+    <string name="client_no_services_body">El negocio todavía no publica servicios para reservar.</string>
+    <string name="client_pick_service">¿Qué servicio quieres?</string>
+    <string name="client_no_appointments_title">Aún no tienes citas</string>
+    <string name="client_no_appointments_body">Cuando reserves, aquí verás tus citas y tu historial.</string>
+    <string name="client_no_appointments">Sin citas</string>
+    <string name="client_upcoming">Próximas</string>
+    <string name="client_past">Historial</string>
+    <string name="client_cancel_title">¿Cancelar la cita?</string>
+    <string name="client_cancel_body">%1$s, %2$s. El negocio recibirá un aviso.</string>
+    <string name="client_leave">Quitar</string>
+    <string name="client_leave_title">¿Quitar este negocio?</string>
+    <string name="client_leave_body">Dejarás de ver %1$s y sus promociones. Tus puntos se conservan si vuelves a unirte.</string>
+    <string name="client_add_points">Sumar puntos</string>
+    <string name="client_redeem">Canjear puntos</string>
+    <string name="client_points_added">Puntos sumados</string>
+    <string name="client_points_redeemed">Puntos canjeados</string>
+    <string name="client_no_points">Sin movimientos de puntos</string>
+    <string name="client_record_visit">Registrar visita</string>
+    <string name="client_visit_recorded">Visita registrada</string>
+    <string name="client_appointments">Citas</string>
+    <string name="client_assign">Asignar membresía</string>
+    <string name="client_renew">Renovar membresía</string>
+    <string name="client_assign_title">Membresía</string>
+    <string name="client_membership_assigned">Membresía asignada</string>
+    <string name="client_membership_cancelled">Membresía cancelada</string>
+    <string name="client_cancel_membership">Cancelar membresía</string>
+    <string name="client_cancel_membership_title">¿Cancelar la membresía?</string>
+    <string name="client_cancel_membership_body">El plan %1$s dejará de estar vigente hoy.</string>
+    <string name="client_notes">Notas privadas</string>
+    <string name="client_notes_hint">Preferencias, alergias, lo que quieras recordar</string>
+    <string name="client_notes_saved">Notas guardadas</string>
+    <string name="client_since">Cliente desde %1$s</string>
+    <string name="clients_search">Buscar cliente</string>
+    <string name="clients_empty_title">Aún no tienes clientes</string>
+    <string name="clients_empty_body">Comparte tu código: tus clientes lo escriben en la app y aparecen aquí.</string>
+    <string name="clients_invite">Invitar clientes</string>
+    <string name="clients_code_label">Tu código</string>
+    <string name="clients_code_help">Compártelo por WhatsApp o pégalo en tu mostrador.</string>
+    <string name="clients_invite_text">Reserva tus citas y junta puntos conmigo en la app Vendo Fácil. Mi código es %1$s</string>
+    <string name="clients_membership_until">%1$s · hasta %2$s</string>
+    <string name="clients_no_membership">Sin membresía</string>
+    <string name="membership_valid_until">Vigente hasta el %1$s</string>
+    <string name="membership_ends_soon">Vence pronto</string>
+    <string name="membership_unlimited">Visitas ilimitadas</string>
+    <string name="membership_visits">%1$d de %2$d visitas usadas</string>
+    <string name="points_reason_visit">Visita</string>
+    <string name="points_reason_redeem">Canje</string>
+    <string name="points_reason_adjust">Ajuste</string>
+    <string name="directory_title">Buscar negocios</string>
+    <string name="directory_welcome">Encuentra tu negocio</string>
+    <string name="directory_welcome_body">Únete para reservar, ver tu membresía y juntar puntos.</string>
+    <string name="directory_code_title">¿Te dieron un código?</string>
+    <string name="directory_code_help">Son 6 letras y números que te comparte el negocio.</string>
+    <string name="directory_find">Buscar código</string>
+    <string name="directory_search">Nombre o giro del negocio</string>
+    <string name="directory_empty_title">Sin resultados</string>
+    <string name="directory_empty_body">Prueba con otro nombre o pide al negocio su código.</string>
+    <string name="directory_member">Ya eres cliente</string>
+    <string name="directory_join">Unirme</string>
+    <string name="directory_open">Abrir</string>
+    <string name="directory_join_body">El negocio verá tu nombre y podrá enviarte confirmaciones y promociones.</string>
+    <string name="error_title">No se pudo cargar</string>
+    <string name="err_generic">Algo salió mal. Inténtalo de nuevo.</string>
+    <string name="err_network">Sin conexión. Revisa tu internet.</string>
+    <string name="err_slot_taken">Ese horario se acaba de ocupar. Elige otro.</string>
+    <string name="err_too_soon">Ese horario es demasiado pronto para reservar.</string>
+    <string name="err_too_far">Aún no se puede reservar con tanta anticipación.</string>
+    <string name="err_outside_hours">El negocio está cerrado a esa hora.</string>
+    <string name="err_staff_unavailable">Esa persona no está disponible a esa hora.</string>
+    <string name="err_booking_disabled">Este negocio no recibe reservas en línea.</string>
+    <string name="err_service_not_bookable">Ese servicio no se puede reservar.</string>
+    <string name="err_too_many_appointments">Ya tienes muchas citas próximas en este negocio.</string>
+    <string name="err_not_a_member">Primero únete a este negocio.</string>
+    <string name="err_code_not_found">No encontramos un negocio con ese código.</string>
+    <string name="err_code_required">Este negocio solo acepta clientes con su código.</string>
+    <string name="err_own_business">Es tu propio negocio.</string>
+    <string name="err_not_allowed">No tienes permiso para hacer esto.</string>
+    <string name="err_already_closed">Esta cita ya se cerró.</string>
+    <string name="err_not_enough_points">No hay puntos suficientes.</string>
+    <string name="err_plan_not_found">Ese plan ya no existe.</string>
+    <string name="err_promotion_limit">Llegaste al límite de 3 promociones por día.</string>
+    <string name="err_payments_not_ready">Los pagos aún no están configurados. Inténtalo más tarde.</string>
+    <string name="err_duration_invalid">Escribe una duración de 5 a 600 minutos.</string>
+    <string name="history_title">Historial de ventas</string>
+    <string name="history_subtitle">Ventas por día y deshacer</string>
+    <string name="stats_title">Estadísticas</string>
+    <string name="stats_subtitle">Ventas y ganancias</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_subtitle">Idioma, pantalla y cuenta</string>
+    <string name="settings_general">General</string>
+    <string name="settings_use_as_client">Usar como cliente</string>
+    <string name="settings_use_as_client_help">Reserva en otros negocios con esta cuenta.</string>
+    <string name="settings_use_as_owner">Usar como dueño</string>
+    <string name="settings_use_as_owner_help">Administra tu propio negocio.</string>
+    <string name="switch_to_client_body">Verás la app como cliente. Tus datos de dueño se conservan y puedes volver cuando quieras.</string>
+    <string name="switch_to_owner_body">Verás la app como dueño de negocio. Tus negocios como cliente se conservan.</string>
+    <string name="login_feature_sales">Ventas con un toque, sin internet</string>
+    <string name="login_feature_agenda">Agenda y reservas en línea</string>
+    <string name="login_feature_memberships">Membresías y puntos para tus clientes</string>
+    <string name="more_business">Tu negocio</string>
+    <string name="more_reports">Reportes</string>
+    <string name="more_app">App</string>
+    <string name="notifications_allow">Permitir</string>
+    <string name="notifications_appointments">Citas</string>
+    <string name="notifications_appointments_help_owner">Te avisamos cuando un cliente reserva o cancela.</string>
+    <string name="notifications_appointments_help_client">Confirmaciones y recordatorios 24 h y 1 h antes.</string>
+    <string name="notifications_promotions">Promociones</string>
+    <string name="notifications_promotions_help">Ofertas de tus negocios (máximo 3 al día por negocio).</string>
+    <string name="palette_violet">Violeta cálido</string>
+    <string name="palette_spa">Spa</string>
+    <string name="palette_rose">Rosa</string>
+    <string name="palette_ocean">Océano</string>
+    <string name="palette_forest">Bosque</string>
+    <string name="palette_graphite">Gris oscuro</string>
+    <string name="palette_plum_gold">Ciruela y oro</string>
+    <string name="palette_lavender_night">Noche lavanda</string>
+    <string name="plans_title">Planes de membresía</string>
+    <string name="plans_subtitle">Vigencia, visitas y precio</string>
+    <string name="plans_help">Los planes se asignan a mano a cada cliente cuando te paga.</string>
+    <string name="plans_add">Nuevo plan</string>
+    <string name="plans_edit">Editar plan</string>
+    <string name="plans_empty_title">Sin planes</string>
+    <string name="plans_empty_body">Crea un plan mensual, por paquete de visitas o anual.</string>
+    <string name="plans_name_hint">Mensual, 10 visitas…</string>
+    <string name="plans_benefits">Beneficios</string>
+    <string name="plans_benefits_hint">Lo que incluye el plan</string>
+    <string name="plans_days">Vigencia (días)</string>
+    <string name="plans_days_help">Al vencer, el cliente recibe un aviso 3 días antes.</string>
+    <string name="plans_visits">Visitas incluidas</string>
+    <string name="plans_visits_help">Déjalo vacío para visitas ilimitadas.</string>
+    <string name="plans_active">Disponible</string>
+    <string name="plans_active_help">Los planes no disponibles no se pueden asignar.</string>
+    <string name="plans_inactive">No disponible</string>
+    <string name="promo_title">Promociones</string>
+    <string name="promo_subtitle">Avisos a todos tus clientes</string>
+    <string name="promo_help">Llega como notificación a tus clientes que aceptan promociones. Máximo 3 al día.</string>
+    <string name="promo_new">Nueva promoción</string>
+    <string name="promo_field_title">Título</string>
+    <string name="promo_field_body">Mensaje</string>
+    <string name="promo_send">Enviar</string>
+    <string name="promo_confirm_title">¿Enviar la promoción?</string>
+    <string name="promo_confirm_body">Se enviará ahora a tus clientes y no se puede deshacer.</string>
+    <string name="promo_sent_title">Promoción enviada</string>
+    <string name="promo_empty">Aún no envías promociones.</string>
+    <string name="role_title">¿Cómo usarás Vendo Fácil?</string>
+    <string name="role_body">Puedes cambiarlo después en Ajustes.</string>
+    <string name="role_owner_title">Tengo un negocio</string>
+    <string name="role_owner_body">Vende, agenda citas, administra clientes, membresías y promociones.</string>
+    <string name="role_client_title">Soy cliente</string>
+    <string name="role_client_body">Reserva en tus negocios favoritos, ve tu membresía y junta puntos.</string>
+    <string name="role_hint">La misma cuenta sirve para las dos cosas.</string>
+    <string name="staff_title">Personal</string>
+    <string name="staff_subtitle">Quién atiende y qué servicios da</string>
+    <string name="staff_help">Si no agregas personal, las citas se agendan con el negocio.</string>
+    <string name="staff_add">Agregar persona</string>
+    <string name="staff_edit">Editar persona</string>
+    <string name="staff_empty_title">Sin personal</string>
+    <string name="staff_empty_body">Agrega a quienes atienden para que tus clientes elijan con quién.</string>
+    <string name="staff_role">Puesto</string>
+    <string name="staff_role_hint">Barbero, terapeuta, entrenador…</string>
+    <string name="staff_services">Servicios que da</string>
+    <string name="staff_services_help">Si no eliges ninguno, da todos.</string>
+    <string name="staff_all_services">Todos los servicios</string>
+    <string name="staff_any">Cualquiera</string>
+    <string name="staff_active">Activo</string>
+    <string name="staff_inactive">Inactivo</string>
+    <string name="staff_delete_title">¿Eliminar a esta persona?</string>
+    <string name="staff_delete_body">%1$s ya no aparecerá para reservar. Sus citas pasadas se conservan.</string>
+    <string name="stock_low">Quedan %1$s</string>
+    <string name="sub_screen_title">Suscripción</string>
+    <string name="sub_pitch_short">Todo tu negocio en una app</string>
+    <string name="sub_benefit_sales">Ventas ilimitadas, también sin internet</string>
+    <string name="sub_benefit_agenda">Agenda y reservas en línea para tus clientes</string>
+    <string name="sub_benefit_clients">Clientes, membresías, puntos y promociones</string>
+    <string name="sub_benefit_backup">Respaldo en la nube y varios teléfonos</string>
+    <string name="sub_stripe_note">El pago se hace con tarjeta en una página segura de Stripe. Al terminar, vuelve a la app.</string>
+    <string name="sync_state_synced">Todo guardado en la nube</string>
+    <string name="sync_state_offline">Sin conexión: se guardará después</string>
+    <string name="sync_state_error">No se pudo sincronizar</string>
+    <string name="sync_state_pending_short">Guardando…</string>
+    <string name="more_subscription">Suscripción</string>
+    <plurals name="sold_today">
+        <item quantity="one">%d vendido hoy</item>
+        <item quantity="other">%d vendidos hoy</item>
+    </plurals>
+    <plurals name="units">
+        <item quantity="one">%d unidad</item>
+        <item quantity="other">%d unidades</item>
+    </plurals>
+    <plurals name="agenda_count">
+        <item quantity="one">%d cita</item>
+        <item quantity="other">%d citas</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d día</item>
+        <item quantity="other">%d días</item>
+    </plurals>
+    <plurals name="days_left">
+        <item quantity="one">Queda %d día</item>
+        <item quantity="other">Quedan %d días</item>
+    </plurals>
+    <plurals name="points">
+        <item quantity="one">%d punto</item>
+        <item quantity="other">%d puntos</item>
+    </plurals>
+    <plurals name="points_available">
+        <item quantity="one">%d punto disponible</item>
+        <item quantity="other">%d puntos disponibles</item>
+    </plurals>
+    <plurals name="promo_sent">
+        <item quantity="one">Se envió a %d cliente</item>
+        <item quantity="other">Se envió a %d clientes</item>
+    </plurals>
+    <plurals name="recipients">
+        <item quantity="one">%d cliente</item>
+        <item quantity="other">%d clientes</item>
+    </plurals>
+    <plurals name="sync_state_pending">
+        <item quantity="one">%d cambio por guardar</item>
+        <item quantity="other">%d cambios por guardar</item>
+    </plurals>
+    <plurals name="units_sold">
+        <item quantity="one">%d unidad vendida hoy</item>
+        <item quantity="other">%d unidades vendidas hoy</item>
+    </plurals>
+    <plurals name="upcoming_count">
+        <item quantity="one">%d cita próxima</item>
+        <item quantity="other">%d citas próximas</item>
+    </plurals>
+    <plurals name="visits">
+        <item quantity="one">%d visita</item>
+        <item quantity="other">%d visitas</item>
+    </plurals>
+    <string-array name="button_sizes">
+        <item>Muy pequeño</item>
+        <item>Pequeño</item>
+        <item>Mediano</item>
+        <item>Grande</item>
+        <item>Muy grande</item>
+    </string-array>
+    <string-array name="language_names">
+        <item>Idioma del sistema</item>
+        <item>Español</item>
+        <item>English</item>
+    </string-array>
+    <string-array name="week_days">
+        <item>Lunes</item>
+        <item>Martes</item>
+        <item>Miércoles</item>
+        <item>Jueves</item>
+        <item>Viernes</item>
+        <item>Sábado</item>
+        <item>Domingo</item>
+    </string-array>
+    <string-array name="tutorial_titles">
+        <item>Tu catálogo y servicios</item>
+        <item>Tu agenda</item>
+        <item>Tus clientes</item>
+        <item>Vende con un toque</item>
+    </string-array>
+    <string-array name="tutorial_bodies">
+        <item>Agrega productos y servicios con precio. A los servicios ponles duración para que tus clientes los reserven.</item>
+        <item>Las reservas llegan solas y sin empalmes. Confirma, inicia y termina cada cita desde aquí.</item>
+        <item>Comparte tu código, asigna membresías y suma puntos en cada visita. También puedes enviar promociones.</item>
+        <item>Toca \"Vendido\" cada vez que vendas. Funciona sin internet y ves tus ganancias en Estadísticas.</item>
+    </string-array>
+    <string-array name="faq_questions">
+        <item>¿Funciona sin internet?</item>
+        <item>¿Cómo corrijo una venta equivocada?</item>
+        <item>¿Cómo funcionan las existencias?</item>
+        <item>¿Qué pasa si cambio de teléfono?</item>
+        <item>¿Cómo cancelo la suscripción?</item>
+        <item>¿Por qué la ganancia dice \"estimada\"?</item>
+        <item>¿Puedo usar la app en dos teléfonos?</item>
+        <item>¿Cómo se unen mis clientes?</item>
+        <item>¿Cómo cobro las membresías?</item>
+        <item>¿Pueden empalmarse dos citas?</item>
+    </string-array>
+    <string-array name="faq_answers">
+        <item>Sí. Registras ventas y editas productos sin conexión; todo se respalda solo cuando vuelve el internet.</item>
+        <item>Justo después de vender toca \"Deshacer\". Si ya pasó, ve a Historial y toca \"Anular\" en esa venta.</item>
+        <item>Activa \"Controlar existencias\" en el producto y escribe cuántas tienes. Cada venta descuenta una unidad; anular una venta la devuelve. Usa \"Reabastecer\" cuando llegue mercancía.</item>
+        <item>Entra con la misma cuenta de Google y tus productos, ventas, fotos y marca se recuperan solos.</item>
+        <item>En Suscripción toca \"Administrar\": se abre el portal seguro de Stripe donde cancelas o cambias tu tarjeta. Conservas el acceso hasta el final del mes pagado.</item>
+        <item>Algunos productos no tienen costo registrado; su ganancia se calcula como si el costo fuera cero. Agrega el costo para que sea exacta.</item>
+        <item>Sí, con la misma cuenta de Google. Las ventas de ambos se suman sin duplicarse.</item>
+        <item>Descargan la app, eligen \"Soy cliente\" y escriben tu código (está en Clientes → Invitar). Si activas el directorio, también te encuentran por nombre.</item>
+        <item>Las cobras tú en tu negocio como siempre y luego asignas el plan al cliente desde su ficha. La app lleva la vigencia y las visitas.</item>
+        <item>No. El servidor revisa cada reserva al instante y rechaza un horario que ya se ocupó, aunque dos personas reserven al mismo tiempo.</item>
+    </string-array>
+</resources>

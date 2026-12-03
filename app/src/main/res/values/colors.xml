@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Paleta "Rosa" (semillas de Material 3). El tema (ui/theme/Theme.kt) genera a partir de ellas el esquema
+    COMPLETO de color en claro y en oscuro, con contraste comprobado. La marca de cada negocio reemplaza estas semillas.
+-->
+<resources>
+    <!-- Principal: botones, "Vendido", selección, cifras clave. Rosa clásico. -->
+    <color name="seed_primary">#DB2777</color>
+    <!-- Secundario: contenedores suaves (hoy, avisos informativos). Gris rosado. -->
+    <color name="seed_secondary">#6E6168</color>
+    <!-- Terciario: lo que va bien (atendida, ganancia, vigente). Verde. -->
+    <color name="seed_accent">#1F7A4D</color>
+    <!-- Neutro: fondos grises muy claros y tarjetas blancas. -->
+    <color name="seed_paper">#F7F6F7</color>
+
+    <!-- Solo para la ventana antes de que dibuje Compose: superficie y principal del esquema claro. -->
+    <color name="window_background">#FAF9FA</color>
+    <color name="window_primary">#DB2777</color>
+    <!-- Fondo del ícono de la app. -->
+    <color name="launcher_background">#FFD9E3</color>
+</resources>

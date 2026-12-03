@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícono: calendario con palomita (citas y ventas) en violeta cálido con pestañas durazno. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#DB2777" android:pathData="M34,32h40a8,8 0,0 1,8 8v34a8,8 0,0 1,-8 8h-40a8,8 0,0 1,-8 -8v-34a8,8 0,0 1,8 -8z" />
+    <path android:fillColor="#9D174D" android:pathData="M40,26h6v12h-6zM62,26h6v12h-6z" />
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="6"
+        android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M42,59l8,8l16,-17" />
+</vector>
